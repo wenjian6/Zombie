@@ -1,0 +1,6 @@
+[
+{"id":1,"name":"Zombie1","health":50,"maxHealth":50,"attack":15},
+{"id":2,"name":"Zombie2","health":100,"maxHealth":100,"attack":25},
+{"id":3,"name":"Zombie3","health":150,"maxHealth":150,"attack":50},
+{"id":4,"name":"Zombie4","health":200,"maxHealth":200,"attack":100}
+]

@@ -1,0 +1,42 @@
+# --- Unity 官方推荐基础过滤 ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[MemoryCaptures]/
+/[Uu]ser[Ss]ettings/
+ 
+# --- 编译结果及生成的项目文件 ---
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.cache
+
+# --- 操作系统临时文件 ---
+.DS_Store
+[Th]umbs.db
+Desktop.ini
+
+# --- 排除 Rider/Visual Studio 缓存 ---
+.idea/
+.vs/
+*.Rider*
+
+# 忽略第三方美术资产
+/[Aa]ssets/Polygon-City Megapolis/
+/[Aa]ssets/Polygon-City Megapolis.meta
+
+/[Aa]ssets/ArtRes/
+/[Aa]ssets/ArtRes.meta
+
+/[Aa]ssets/ArmoredKnight/
+/[Aa]ssets/ArmoredKnight.meta
